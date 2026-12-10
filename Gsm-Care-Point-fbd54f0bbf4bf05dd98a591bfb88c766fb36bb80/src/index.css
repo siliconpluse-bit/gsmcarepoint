@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-navy: #071b35;
+  --color-navy-deep: #06172d;
+  --color-navy-mid: #0c2b50;
+  --color-cyan: #18c6d9;
+  --color-cyan-soft: #7ceaf1;
+  --color-ink: #14243a;
+  --color-muted: #617187;
+  --color-paper: #f4f8fc;
+  --color-line: #e2eaf2;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid #18c6d9;
+      outline-offset: 2px;
+    }
+  }
+}

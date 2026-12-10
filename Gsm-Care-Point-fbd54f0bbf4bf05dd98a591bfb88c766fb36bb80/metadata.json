@@ -1,0 +1,6 @@
+{
+  "name": "GSM CARE POINT",
+  "description": "Mobile Repair Academy — Learn practical mobile phone servicing and repair skills, manage your academy content, and export a ready-to-publish website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
